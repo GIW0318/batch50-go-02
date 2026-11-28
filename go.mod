@@ -1,0 +1,3 @@
+module gsb/batch50-go-safety-vuln2-03
+
+go 1.23
